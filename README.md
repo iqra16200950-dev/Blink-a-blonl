@@ -2,7 +2,9 @@
 This is my first ever pcb made using blueprints' guide : https://blueprint.hackclub.com/starter-projects/blinkyeda.It is a blinky pcb made in the shape of shooting star cause stars are cool and so are hardware projects. 
 # Why I made it
 I wanted to learn hardware 
+
 It looks cool
+
 Hardware is very auraful
 
 # final PCB
